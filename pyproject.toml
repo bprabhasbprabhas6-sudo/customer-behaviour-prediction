@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webmining-beacon"
+version = "1.0.0"
+description = "Customer behaviour prediction with web usage mining and a Streamlit dashboard"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Beacon project" }]
+keywords = [
+    "web-usage-mining",
+    "customer-behaviour",
+    "purchase-propensity",
+    "streamlit",
+    "machine-learning",
+]
+dependencies = [
+    "numpy>=1.26,<3",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "xgboost>=2.0",
+    "shap>=0.46",
+    "matplotlib>=3.8",
+    "joblib>=1.4",
+    "streamlit>=1.67",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+beacon-pipeline = "webmining.pipeline:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-q"
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"

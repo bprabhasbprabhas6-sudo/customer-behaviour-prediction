@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Raw data (regenerate with the pipeline)
+data/raw/synthetic/web_logs.csv
+data/raw/uci/*.zip
+
+# Large event-level extract; the dashboard only reads sessions/model_features
+data/processed/*/events.csv
+
+# Transient run logs
+reports/pipeline_run.log
+
+# Streamlit / editor
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

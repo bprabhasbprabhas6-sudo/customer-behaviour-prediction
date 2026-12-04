@@ -1,0 +1,14 @@
+# Core analysis
+numpy>=1.26,<3
+pandas>=2.2
+scikit-learn>=1.5
+xgboost>=2.0
+shap>=0.46
+matplotlib>=3.8
+joblib>=1.4
+
+# Dashboard
+streamlit>=1.67
+
+# Development
+pytest>=8.0

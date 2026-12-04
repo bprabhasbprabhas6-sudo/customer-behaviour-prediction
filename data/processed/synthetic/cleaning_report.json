@@ -1,0 +1,17 @@
+{
+  "input_events": 176669,
+  "invalid_timestamps": 0,
+  "duplicate_events": 0,
+  "missing_user_agent": 0,
+  "bot_events": 38873,
+  "failed_requests": 1944,
+  "static_requests": 0,
+  "missing_cookie_events": 0,
+  "sessions_dropped_short": 0,
+  "clean_events": 135852,
+  "dropped_events": 40817,
+  "n_sessions": 35810,
+  "n_users": 22265,
+  "n_purchases": 1907,
+  "median_pages_per_session": 4.0
+}
